@@ -1,0 +1,78 @@
+# =========================
+# Dependencies
+# =========================
+node_modules/
+**/node_modules/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Expo / React Native
+# =========================
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Expo generated
+frontend/.expo/
+frontend/dist/
+
+# =========================
+# Metro
+# =========================
+.metro-health-check*
+
+# =========================
+# Logs
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Android
+# =========================
+android/.gradle/
+android/app/build/
+
+# =========================
+# iOS
+# =========================
+ios/build/
+DerivedData/
+
+# =========================
+# Coverage
+# =========================
+coverage/
+
+# =========================
+# Temporary Files
+# =========================
+*.tmp
+*.temp
+
+# =========================
+# Build
+# =========================
+build/
